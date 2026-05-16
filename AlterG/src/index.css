@@ -1,0 +1,21 @@
+/* 1. All imports MUST go at the top */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap");
+@import "tailwindcss";
+
+/* 2. Configuration blocks come next */
+:root {
+	--color-brand-bg: #0f0f0f;
+	--color-brand-text: #f5f5f5;
+	--color-accent: #c58b45;
+	--color-muted: #b0b0b0;
+
+	--font-sans: "Inter", sans-serif;
+	--font-serif: "Cormorant Garamond", serif;
+}
+
+/* 3. Standard global styles last */
+body {
+	background-color: var(--color-brand-bg);
+	color: var(--color-brand-text);
+	font-family: var(--font-sans);
+}
